@@ -18,13 +18,13 @@ The total assembly score is based on the score of each individual contig in the 
 
 ### USAGE:
 
-**NOTE: **Important that paired end reads are all paired ( does not contain orphan reads ).   
+**NOTE:**Important that paired end reads are all paired ( does not contain orphan reads ).   
 
 Using Transrate is simple.   
 Example of evaluation of assembly constructed from two sets of paired end reads using 10 CPU threads:   
 transrate --threads 10 --assembly path/Trinity.fasta --left /path/forward_reads_sample1.fastq,/path/forwards_reads_sample2.fastq --right /path/reverse_reads_sample1.fastq,/path/reverse_reads_sample2.fastq --output /path/results_directory
 
-**NOTE: **If you do not specify reads, Read mapping metric will not be used. If you do not specify a reference, then Comparative metrics will not be used. Contig stats will always be provided.    
+**NOTE:**If you do not specify reads, Read mapping metric will not be used. If you do not specify a reference, then Comparative metrics will not be used. Contig stats will always be provided.    
 
 Transrate command list:    
   --assembly            
@@ -38,7 +38,7 @@ Reference proteome or transcriptome file in FASTA format
   --threads            
 Number of threads to use (default: 8)     
   --merge-assemblies   
-Merge best contigs from multiple assemblies into file    
+Merge beshttp://www.molgen.mpg.de/IMPRS/applicationt contigs from multiple assemblies into file    
   --output              
 Directory where results are output (will be created) (default: transrate_results)        
   --loglevel            
