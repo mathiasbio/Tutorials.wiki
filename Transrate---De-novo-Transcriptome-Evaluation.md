@@ -27,16 +27,15 @@ transrate --threads 10 --assembly path/Trinity.fasta --left /path/forward_reads_
 **NOTE: **If you do not specify reads, Read mapping metric will not be used. If you do not specify a reference, then Comparative metrics will not be used. Contig stats will always be provided.    
 
 Transrate command list:    
-  --assembly=<s>            Assembly file(s) in FASTA format, comma-separated    
-  --left=<s>                Left reads file(s) in FASTQ format, comma-separated    
-  --right=<s>               Right reads file(s) in FASTQ format, comma-separated    
-  --reference=<s>           Reference proteome or transcriptome file in FASTA format    
-  --threads=<i>             Number of threads to use (default: 8)     
-  --merge-assemblies=<s>    Merge best contigs from multiple assemblies into file   
-  --output=<s>              Directory where results are output (will be created) (default:   
-                            transrate_results)   
-  --loglevel=<s>            Log level. One of [error, info, warn, debug] (default: info)    
-  --install-deps=<s>        Install any missing dependencies. One of [ref]   
+  --assembly            Assembly file(s) in FASTA format, comma-separated    
+  --left                Left reads file(s) in FASTQ format, comma-separated    
+  --right               Right reads file(s) in FASTQ format, comma-separated    
+  --reference           Reference proteome or transcriptome file in FASTA format    
+  --threads             Number of threads to use (default: 8)     
+  --merge-assemblies    Merge best contigs from multiple assemblies into file   
+  --output              Directory where results are output (will be created) (default:                    transrate_results)   
+  --loglevel            Log level. One of [error, info, warn, debug] (default: info)    
+  --install-deps        Install any missing dependencies. One of [ref]   
   --examples                Show some example commands with explanations   
 
 
